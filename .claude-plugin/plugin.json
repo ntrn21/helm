@@ -1,0 +1,7 @@
+{
+  "name": "helm",
+  "version": "0.3.0",
+  "description": "Agent, files and approval panes, status line, notifications, safety guard, autocheck, time log and ship/handoff/todo commands for Claude Code, in one quiet dark look.",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
